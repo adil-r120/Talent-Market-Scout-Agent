@@ -13,14 +13,15 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
 from pydantic import BaseModel, Field
 
-from talent_scout.adzuna import AdzunaClient
-from talent_scout.analysis import (
+from talent_scout.adzuna_client import AdzunaClient
+from talent_scout.brief_renderer import render_brief_markdown
+from talent_scout.config import Settings
+from talent_scout.market_analysis import (
     chunk_postings_for_llm,
     compute_market_metrics,
     deduplicate_postings,
     is_posting_relevant,
 )
-from talent_scout.config import Settings
 from talent_scout.models import (
     BatchExtractionResult,
     ClarificationTurn,
@@ -32,8 +33,7 @@ from talent_scout.models import (
     RunNotes,
     SearchPlan,
 )
-from talent_scout.render import render_brief_markdown
-from talent_scout.tools import build_adzuna_search_tool
+from talent_scout.search_tools import build_adzuna_search_tool
 
 logger = logging.getLogger(__name__)
 

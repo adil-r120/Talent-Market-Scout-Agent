@@ -1,498 +1,371 @@
 {
-  "role": "Software Engineer",
-  "location": "Austin",
-  "summary": "The Software Engineer talent market in Austin features 50 total postings, indicating a competitive landscape with high active demand across multiple employers. Currently, salary disclosure stands at 12.0 percent across 6 postings with a median salary of 169000.0 USD. Key technical skills in demand include Distributed Systems, AI, Java, Cloud-native, and Python.",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The talent market for Data Analysts in Bangalore features a competitive outlook with 49 total postings across multiple employers. Salary disclosure stands at 12.2% across 6 postings, with a median salary of 15300.0 USD. Top demanded skills include Data Analysis, Analytics, Data Analytics, Data Science, and AI.",
   "insights": [
     {
       "dimension": "Demand & volume",
-      "finding": "Found 50 unique relevant postings (29 in last 7 days, 50 in last 30 days); top hiring employers: Elastic (12), Oracle Corporation (4), Charles Schwab (3).",
+      "finding": "Found 49 unique relevant postings (17 in last 7 days, 49 in last 30 days); top hiring employers: Eurofins GSC IT DC (3), Smiths Detection (2), Euromonitor (2).",
       "confidence": "High",
-      "supporting_postings": 50,
+      "supporting_postings": 49,
       "evidence_ids": [
-        "5996272974",
-        "5996272946",
-        "5975947797",
-        "5994772344",
-        "5996233668",
-        "5994422570",
-        "5996234281",
-        "5994772126",
-        "5988225894",
-        "5989975507"
+        "5983734064",
+        "5969568911",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "5963066900",
+        "5964774530",
+        "5972408749",
+        "5979238099"
       ]
     },
     {
       "dimension": "Compensation",
-      "finding": "12.0% (6/50) disclosed employer pay; annualized median is USD 169,000 (middle 50%: USD 138,750 - 197,000).",
+      "finding": "12.2% (6/49) disclosed employer pay; annualized median is USD 15,300 (middle 50%: USD 13,200 - 18,750).",
       "confidence": "Medium",
       "supporting_postings": 6,
       "evidence_ids": [
-        "5996272974",
-        "5996272946",
-        "5975947797",
-        "5994422570",
-        "5989004465",
-        "5968756436"
+        "5987233012",
+        "5997996462",
+        "5964494066",
+        "5963084588",
+        "5967974292",
+        "5993596793"
       ]
     },
     {
       "dimension": "Skills",
-      "finding": "Most-requested skills across analyzed postings: Distributed Systems (13), AI (8), Java (5), Cloud-native (4), Python (4).",
-      "confidence": "Medium",
-      "supporting_postings": 13,
+      "finding": "Most-requested skills across analyzed postings: Data Analysis (16), Analytics (6), Data Analytics (6), Data Science (5), AI (4).",
+      "confidence": "High",
+      "supporting_postings": 16,
       "evidence_ids": [
-        "5973283151",
-        "5989968957",
-        "5989973342",
-        "5993502129",
-        "5993502239",
-        "5993502915",
-        "5993502921",
-        "5993502930",
-        "5993502952",
-        "5994772126"
+        "5964494066",
+        "5964782207",
+        "5967974292",
+        "5969568911",
+        "5970531286",
+        "5970562569",
+        "5972595057",
+        "5973111570",
+        "5979238099",
+        "5984919007"
       ]
     }
   ],
   "top_employers": [
     [
-      "Elastic",
-      12
-    ],
-    [
-      "Oracle Corporation",
-      4
-    ],
-    [
-      "Charles Schwab",
+      "Eurofins GSC IT DC",
       3
     ],
     [
-      "Procore",
-      3
+      "Smiths Detection",
+      2
     ],
     [
-      "IBM",
+      "Euromonitor",
+      2
+    ],
+    [
+      "HyrHub",
+      2
+    ],
+    [
+      "Labcorp",
       2
     ]
   ],
   "top_skills": [
     {
-      "skill": "Distributed Systems",
-      "posting_count": 13,
-      "share_pct": 26.0,
+      "skill": "Data Analysis",
+      "posting_count": 16,
+      "share_pct": 32.7,
       "evidence_ids": [
-        "5973283151",
-        "5989968957",
-        "5989973342",
-        "5993502129",
-        "5993502239",
-        "5993502915",
-        "5993502921",
-        "5993502930",
-        "5993502952",
-        "5994772126"
+        "5964494066",
+        "5964782207",
+        "5967974292",
+        "5969568911",
+        "5970531286",
+        "5970562569",
+        "5972595057",
+        "5973111570",
+        "5979238099",
+        "5984919007"
       ]
     },
     {
-      "skill": "AI",
-      "posting_count": 8,
-      "share_pct": 16.0,
+      "skill": "Analytics",
+      "posting_count": 6,
+      "share_pct": 12.2,
       "evidence_ids": [
-        "5963355421",
-        "5964988857",
-        "5966895741",
-        "5968756436",
-        "5980531765",
-        "5989972318",
-        "5991316867",
-        "5998545109"
-      ]
-    },
-    {
-      "skill": "Java",
-      "posting_count": 5,
-      "share_pct": 10.0,
-      "evidence_ids": [
-        "5989972318",
-        "5991299887",
-        "5991300544",
-        "5996234281",
-        "5998545109"
-      ]
-    },
-    {
-      "skill": "Cloud-native",
-      "posting_count": 4,
-      "share_pct": 8.0,
-      "evidence_ids": [
-        "5973283151",
-        "5996272946",
-        "5996272974",
-        "5998555187"
-      ]
-    },
-    {
-      "skill": "Python",
-      "posting_count": 4,
-      "share_pct": 8.0,
-      "evidence_ids": [
-        "5963697715",
-        "5989975507",
-        "5989978241",
-        "5992379691"
-      ]
-    },
-    {
-      "skill": "Search AI",
-      "posting_count": 4,
-      "share_pct": 8.0,
-      "evidence_ids": [
-        "5993502319",
-        "5993502454",
-        "5993502930",
-        "5993502952"
-      ]
-    },
-    {
-      "skill": "C++",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5963697715",
-        "5988076392",
-        "5994422570"
-      ]
-    },
-    {
-      "skill": "Cloud Infrastructure",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5989973342",
-        "5993502250",
-        "5996233668"
-      ]
-    },
-    {
-      "skill": "Database Internals",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5993502129",
-        "5993502454",
-        "5993502915"
-      ]
-    },
-    {
-      "skill": "Elasticsearch",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5993502432",
-        "5993502878",
-        "5993502929"
-      ]
-    },
-    {
-      "skill": "Linux",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5963697715",
-        "5989978241",
-        "5994422570"
-      ]
-    },
-    {
-      "skill": "Platform Engineering",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5993502319",
-        "5993502328",
-        "5993502921"
-      ]
-    },
-    {
-      "skill": "Software Architecture",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5975947797",
-        "5994772126",
-        "5994772344"
-      ]
-    },
-    {
-      "skill": "Testing",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5989004465",
-        "5992379177",
-        "5992379691"
-      ]
-    },
-    {
-      "skill": "Wireless Communication",
-      "posting_count": 3,
-      "share_pct": 6.0,
-      "evidence_ids": [
-        "5963697715",
-        "5989975507",
-        "5989978241"
-      ]
-    },
-    {
-      "skill": "3GPP",
-      "posting_count": 2,
-      "share_pct": 4.0,
-      "evidence_ids": [
-        "5963697715",
-        "5989975507"
-      ]
-    },
-    {
-      "skill": "Backend",
-      "posting_count": 2,
-      "share_pct": 4.0,
-      "evidence_ids": [
-        "5983861164",
-        "5991299887"
-      ]
-    },
-    {
-      "skill": "C/C++",
-      "posting_count": 2,
-      "share_pct": 4.0,
-      "evidence_ids": [
-        "5989975507",
-        "5989978241"
-      ]
-    },
-    {
-      "skill": "CI/CD",
-      "posting_count": 2,
-      "share_pct": 4.0,
-      "evidence_ids": [
-        "5992379691",
-        "5993502319"
-      ]
-    },
-    {
-      "skill": "Cloud Systems",
-      "posting_count": 2,
-      "share_pct": 4.0,
-      "evidence_ids": [
-        "5983862005",
-        "5988225894"
+        "5985833675",
+        "5987835937",
+        "5989786317",
+        "5996255177",
+        "5996767200",
+        "5997131553"
       ]
     },
     {
       "skill": "Data Analytics",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "posting_count": 6,
+      "share_pct": 12.2,
       "evidence_ids": [
-        "5993502319",
-        "5998097841"
+        "5986177203",
+        "5987239980",
+        "5988869388",
+        "5988869393",
+        "5990723811",
+        "5993356835"
       ]
     },
     {
-      "skill": "Full-Stack",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Data Science",
+      "posting_count": 5,
+      "share_pct": 10.2,
       "evidence_ids": [
-        "5975947797",
-        "5989972318"
+        "5965395340",
+        "5970562569",
+        "5975254354",
+        "5985833675",
+        "5996252513"
       ]
     },
     {
-      "skill": "GCP",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "AI",
+      "posting_count": 4,
+      "share_pct": 8.2,
       "evidence_ids": [
-        "5998545109",
-        "5998555187"
+        "5973111570",
+        "5987239980",
+        "5988869388",
+        "5988869393"
       ]
     },
     {
-      "skill": "Lucene",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Business Intelligence",
+      "posting_count": 4,
+      "share_pct": 8.2,
       "evidence_ids": [
-        "5993502432",
-        "5993502929"
+        "5982300432",
+        "5984919007",
+        "5988869388",
+        "5988869393"
       ]
     },
     {
-      "skill": "Performance Tuning",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Payments",
+      "posting_count": 4,
+      "share_pct": 8.2,
       "evidence_ids": [
-        "5993502930",
-        "5993502952"
+        "5964774530",
+        "5964782207",
+        "5988271203",
+        "5991319463"
       ]
     },
     {
-      "skill": "React",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "SQL",
+      "posting_count": 4,
+      "share_pct": 8.2,
       "evidence_ids": [
-        "5989004465",
-        "5989972318"
+        "5972370915",
+        "5983734064",
+        "5993596793",
+        "5996767200"
       ]
     },
     {
-      "skill": "Search Engines",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Data Governance",
+      "posting_count": 3,
+      "share_pct": 6.1,
       "evidence_ids": [
-        "5993502878",
-        "5993502929"
+        "5987835937",
+        "5988271203",
+        "5989786317"
       ]
     },
     {
-      "skill": "Security",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Data Modeling",
+      "posting_count": 3,
+      "share_pct": 6.1,
       "evidence_ids": [
-        "5963355421",
-        "5993502328"
+        "5983333533",
+        "5986479610",
+        "5996767200"
       ]
     },
     {
-      "skill": "Software Design",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Data Quality",
+      "posting_count": 3,
+      "share_pct": 6.1,
       "evidence_ids": [
-        "5996272946",
-        "5996272974"
+        "5972408749",
+        "5987835937",
+        "5989786317"
       ]
     },
     {
-      "skill": "Software Development",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Life Sciences",
+      "posting_count": 3,
+      "share_pct": 6.1,
       "evidence_ids": [
-        "5989004465",
-        "5998097841"
+        "5963084588",
+        "5964494066",
+        "5995666089"
       ]
     },
     {
-      "skill": "Storage Engine",
-      "posting_count": 2,
-      "share_pct": 4.0,
+      "skill": "Reporting",
+      "posting_count": 3,
+      "share_pct": 6.1,
       "evidence_ids": [
-        "5993502129",
-        "5993502915"
+        "5986479610",
+        "5987835937",
+        "5989786317"
       ]
     },
     {
-      "skill": "TypeScript",
+      "skill": "Artificial Intelligence",
       "posting_count": 2,
-      "share_pct": 4.0,
+      "share_pct": 4.1,
       "evidence_ids": [
-        "5975947797",
-        "5992379691"
+        "5965395340",
+        "5978647204"
       ]
     },
     {
-      "skill": "Vector Search",
+      "skill": "Auditing",
       "posting_count": 2,
-      "share_pct": 4.0,
+      "share_pct": 4.1,
       "evidence_ids": [
-        "5993502878",
-        "5993502929"
+        "5972595057",
+        "5991319463"
       ]
     },
     {
-      "skill": "Web Apps",
+      "skill": "Biopharma",
       "posting_count": 2,
-      "share_pct": 4.0,
+      "share_pct": 4.1,
       "evidence_ids": [
-        "5992379177",
-        "5992379691"
+        "5963084588",
+        "5964494066"
       ]
     },
     {
-      "skill": "4G LTE",
+      "skill": "Data Architecture",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5987835937",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Data Cleansing",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5972370915",
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "Data Engineering",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5978647204",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "Data Management",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5987835937",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Data Pipelines",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5993596793",
+        "5997996462"
+      ]
+    },
+    {
+      "skill": "Data Visualization",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5984919007",
+        "5986479610"
+      ]
+    },
+    {
+      "skill": "Data Warehousing",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5983333533",
+        "5984919007"
+      ]
+    },
+    {
+      "skill": "Digital Assets",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5975254354",
+        "5994548741"
+      ]
+    },
+    {
+      "skill": "Laboratory Services",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5992087736",
+        "5995667225"
+      ]
+    },
+    {
+      "skill": "Market Research",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5986177203",
+        "5993356835"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5983734064",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "AI Engineering",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989975507"
+        "5985833675"
       ]
     },
     {
-      "skill": "5G",
+      "skill": "API",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5963697715"
-      ]
-    },
-    {
-      "skill": "5G NR",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5989975507"
-      ]
-    },
-    {
-      "skill": "AI Platform",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5983862005"
-      ]
-    },
-    {
-      "skill": "API Development",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5998545109"
-      ]
-    },
-    {
-      "skill": "API Integrations",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5992379177"
-      ]
-    },
-    {
-      "skill": "API Security",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5991300544"
-      ]
-    },
-    {
-      "skill": "APIs",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5989972318"
-      ]
-    },
-    {
-      "skill": "Access Management",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5998545109"
-      ]
-    },
-    {
-      "skill": "Algorithms",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5994422570"
+        "5963066900"
       ]
     },
     {
@@ -500,143 +373,183 @@
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5990067081"
+        "5988869393"
       ]
     },
     {
-      "skill": "Architecture",
+      "skill": "Automation",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861431"
+        "5975254354"
       ]
     },
     {
-      "skill": "Automation Scripts",
+      "skill": "Automotive Industry",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5992379177"
+        "5990723811"
       ]
     },
     {
-      "skill": "B2B Software",
+      "skill": "Azure Cloud",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502239"
+        "5967974292"
       ]
     },
     {
-      "skill": "Billing Core",
+      "skill": "Blockchain",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502921"
+        "5975254354"
       ]
     },
     {
-      "skill": "Billing Systems",
+      "skill": "Brand Stewardship",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5990067081"
+        "5987462482"
       ]
     },
     {
-      "skill": "Browser Development",
+      "skill": "Business Analysis",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5963355421"
+        "5967974292"
       ]
     },
     {
-      "skill": "Business Transformation",
+      "skill": "Business Management Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5962559172"
+        "5986479610"
       ]
     },
     {
-      "skill": "C",
+      "skill": "CRM",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5963697715"
+        "5996255177"
       ]
     },
     {
-      "skill": "Cloud Provisioning",
+      "skill": "Client Reporting",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861431"
+        "5984919007"
       ]
     },
     {
-      "skill": "Cloud Security",
+      "skill": "Clinical Data",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502239"
+        "5995667225"
       ]
     },
     {
-      "skill": "Cloud Services",
+      "skill": "Clinical Data Analysis",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5973283151"
+        "5963084588"
       ]
     },
     {
-      "skill": "Cloud-Native",
+      "skill": "Clinical Research",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5998545109"
+        "5964494066"
       ]
     },
     {
-      "skill": "Cloud-Native Software",
+      "skill": "Commercial Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5998097841"
+        "5978647204"
       ]
     },
     {
-      "skill": "Control Plane",
+      "skill": "Compliance",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502328"
+        "5963463980"
       ]
     },
     {
-      "skill": "Core Infrastructure",
+      "skill": "Consulting",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989968957"
+        "5993508417"
       ]
     },
     {
-      "skill": "Crypto",
+      "skill": "Consumer Research",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991316867"
+        "5993356835"
       ]
     },
     {
-      "skill": "Data Engineering",
+      "skill": "Conversational Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5996233668"
+        "5986479610"
+      ]
+    },
+    {
+      "skill": "DAX",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983734064"
+      ]
+    },
+    {
+      "skill": "Dashboarding",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983333533"
+      ]
+    },
+    {
+      "skill": "Dashboards",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997996462"
+      ]
+    },
+    {
+      "skill": "Data Discovery",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
+      ]
+    },
+    {
+      "skill": "Data Enrichment",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
       ]
     },
     {
@@ -644,47 +557,127 @@
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5988225894"
+        "5963066900"
       ]
     },
     {
-      "skill": "Data Structures",
+      "skill": "Data Integration",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5994422570"
+        "5983333533"
       ]
     },
     {
-      "skill": "Derivatives",
+      "skill": "Data Migration",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991316867"
+        "5972408749"
       ]
     },
     {
-      "skill": "Digital Banking",
+      "skill": "Data Mining",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5967861420"
+        "5972370915"
       ]
     },
     {
-      "skill": "Distributed Processing",
+      "skill": "Data Operations",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5980531765"
+        "5982300432"
       ]
     },
     {
-      "skill": "Distributed Services",
+      "skill": "Data Preparation",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991299887"
+        "5982300432"
+      ]
+    },
+    {
+      "skill": "Data Reporting",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996255177"
+      ]
+    },
+    {
+      "skill": "Data Research",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
+      ]
+    },
+    {
+      "skill": "Data Validation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5982300432"
+      ]
+    },
+    {
+      "skill": "Data-led Decision Making",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987462482"
+      ]
+    },
+    {
+      "skill": "Database Design",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Databricks",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972408749"
+      ]
+    },
+    {
+      "skill": "Diagnostics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5995667225"
+      ]
+    },
+    {
+      "skill": "Digital Media",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990723811"
+      ]
+    },
+    {
+      "skill": "Digital Transformation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5967974292"
+      ]
+    },
+    {
+      "skill": "ELT",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993596793"
       ]
     },
     {
@@ -692,175 +685,175 @@
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5990067081"
+        "5969568911"
       ]
     },
     {
-      "skill": "Edge Computing",
+      "skill": "ETL",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5980531765"
+        "5993596793"
       ]
     },
     {
-      "skill": "Enterprise Software",
+      "skill": "Ecommerce Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5990067081"
+        "5970562569"
       ]
     },
     {
-      "skill": "Equities",
+      "skill": "Engineering",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991316867"
+        "5963463980"
       ]
     },
     {
-      "skill": "Event-driven Architecture",
+      "skill": "Environment Health and Safety",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5998555187"
+        "5972595057"
       ]
     },
     {
-      "skill": "Fault-tolerant Systems",
+      "skill": "Experience Design",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989968957"
+        "5986479610"
       ]
     },
     {
-      "skill": "FedRAMP",
+      "skill": "Finance",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861431"
+        "5987233012"
       ]
     },
     {
-      "skill": "Financial Systems",
+      "skill": "Financial Data Analysis",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991299887"
+        "5991319463"
       ]
     },
     {
-      "skill": "Financial Technology",
+      "skill": "Financial Infrastructure",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5967861420"
+        "5964782207"
       ]
     },
     {
-      "skill": "Full-Stack Development",
+      "skill": "Financial Services",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5968756436"
+        "5997131553"
       ]
     },
     {
-      "skill": "Generative AI",
+      "skill": "Financial Services Software",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5964988857"
+        "5988271203"
       ]
     },
     {
-      "skill": "Git",
+      "skill": "Fintech",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5992379691"
+        "5964774530"
       ]
     },
     {
-      "skill": "High Frequency Trading",
+      "skill": "Governance",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5988076392"
+        "5996926719"
       ]
     },
     {
-      "skill": "IAM",
+      "skill": "Healthcare Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502328"
+        "5985833675"
       ]
     },
     {
-      "skill": "Identity Management",
+      "skill": "Healthcare Systems",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991300544"
+        "5970531286"
       ]
     },
     {
-      "skill": "Infrastructure",
+      "skill": "IT Portfolio Management",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983862005"
+        "5996926719"
       ]
     },
     {
-      "skill": "Infrastructure as Code",
+      "skill": "Ind AS 109",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861431"
+        "5987233012"
       ]
     },
     {
-      "skill": "Integration",
+      "skill": "Intelligent Automation",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5998555187"
+        "5988869393"
       ]
     },
     {
-      "skill": "LLMs",
+      "skill": "LIMS",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989972318"
+        "5969568911"
       ]
     },
     {
-      "skill": "Lending Solutions",
+      "skill": "Lending",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5967861420"
+        "5988271203"
       ]
     },
     {
-      "skill": "Low-latency Systems",
+      "skill": "MIS",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991300544"
+        "5997131553"
       ]
     },
     {
-      "skill": "MAC",
+      "skill": "MLOps",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989978241"
+        "5978647204"
       ]
     },
     {
@@ -868,247 +861,207 @@
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5988076392"
+        "5978647204"
       ]
     },
     {
-      "skill": "Micro Front-ends",
+      "skill": "Marketing Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861164"
+        "5987462482"
       ]
     },
     {
-      "skill": "Microservices",
+      "skill": "Portfolio Analysis",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5973283151"
+        "5987233012"
       ]
     },
     {
-      "skill": "Monitoring",
+      "skill": "Power Platform",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989973342"
+        "5988869388"
       ]
     },
     {
-      "skill": "Observability",
+      "skill": "Power Query",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989973342"
+        "5983734064"
       ]
     },
     {
-      "skill": "Open Source",
+      "skill": "Predictive Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5964988857"
+        "5985833675"
       ]
     },
     {
-      "skill": "Orchestration",
+      "skill": "Problem Solving",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5988225894"
+        "5973111570"
       ]
     },
     {
-      "skill": "PHY",
+      "skill": "Process Compliance",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989978241"
+        "5996926719"
       ]
     },
     {
-      "skill": "Platform Control Plane",
+      "skill": "Product Development",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502250"
+        "5984919007"
       ]
     },
     {
-      "skill": "Prediction Markets",
+      "skill": "Programmatic Media",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991316867"
+        "5996252513"
       ]
     },
     {
-      "skill": "Predictive AI",
+      "skill": "Programming",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5964988857"
+        "5986177203"
       ]
     },
     {
-      "skill": "Protocol Stacks",
+      "skill": "Python",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989978241"
+        "5993596793"
       ]
     },
     {
-      "skill": "Query Engine",
+      "skill": "Quality Management",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502454"
+        "5963463980"
       ]
     },
     {
-      "skill": "RRC",
+      "skill": "R&D Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989978241"
+        "5963084588"
       ]
     },
     {
-      "skill": "Real-time Systems",
+      "skill": "Reporting & Analytics",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5994422570"
+        "5996926719"
       ]
     },
     {
-      "skill": "Ruby",
+      "skill": "Research",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861164"
+        "5975254354"
       ]
     },
     {
-      "skill": "Rust",
+      "skill": "Risk Analysis",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5994422570"
+        "5987233012"
       ]
     },
     {
-      "skill": "SaaS",
+      "skill": "SAP",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5983861164"
+        "5972408749"
       ]
     },
     {
-      "skill": "Scalability",
+      "skill": "Salesforce",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5989968957"
+        "5996255177"
       ]
     },
     {
-      "skill": "Scalable Systems",
+      "skill": "Social Impact",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5996234281"
+        "5993508417"
       ]
     },
     {
-      "skill": "Search Infrastructure",
+      "skill": "Software",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502432"
+        "5963463980"
       ]
     },
     {
-      "skill": "Secure Compute",
+      "skill": "Software Engineering",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5996272946"
+        "5987239980"
       ]
     },
     {
-      "skill": "Serverless",
+      "skill": "Solution Delivery",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5993502250"
+        "5994548741"
       ]
     },
     {
-      "skill": "Software Platforms",
+      "skill": "Strategy",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5966895741"
+        "5964782207"
       ]
     },
     {
-      "skill": "Software Solutions",
+      "skill": "Tableau",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5962559172"
+        "5997131553"
       ]
     },
     {
-      "skill": "Stablecoins",
+      "skill": "Visualization",
       "posting_count": 1,
       "share_pct": 2.0,
       "evidence_ids": [
-        "5991316867"
-      ]
-    },
-    {
-      "skill": "Supply Chain Management",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5966895741"
-      ]
-    },
-    {
-      "skill": "Trading Infrastructure",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5988076392"
-      ]
-    },
-    {
-      "skill": "UI/UX",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5983861164"
-      ]
-    },
-    {
-      "skill": "Web Development",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5983861164"
-      ]
-    },
-    {
-      "skill": "Web Technologies",
-      "posting_count": 1,
-      "share_pct": 2.0,
-      "evidence_ids": [
-        "5963355421"
+        "5983333533"
       ]
     }
   ],
@@ -1116,52 +1069,58 @@
     "currency": "USD",
     "pay_period": "annual",
     "disclosed_count": 6,
-    "predicted_excluded_count": 44,
+    "predicted_excluded_count": 0,
     "incompatible_excluded_count": 0,
-    "disclosure_rate_pct": 12.0,
-    "median_annual": 169000.0,
-    "p25_annual": 138750.0,
-    "p75_annual": 197000.0,
+    "disclosure_rate_pct": 12.2,
+    "median_annual": 15300.0,
+    "p25_annual": 13200.0,
+    "p75_annual": 18750.0,
     "evidence_ids": [
-      "5996272974",
-      "5996272946",
-      "5975947797",
-      "5994422570",
-      "5989004465",
-      "5968756436"
+      "5987233012",
+      "5997996462",
+      "5964494066",
+      "5963084588",
+      "5967974292",
+      "5993596793"
     ]
   },
   "recommendations": {
-    "suggested_job_title": "Software Engineer",
-    "salary_band": "USD 138,750 - 197,000 per year (middle 50%)",
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "USD 13,200 - 18,750 per year (middle 50%)",
     "top_skills_to_lead_with": [
-      "Distributed Systems",
-      "AI",
-      "Java",
-      "Cloud-native",
-      "Python"
+      "Data Analysis",
+      "Analytics",
+      "Data Analytics",
+      "Data Science",
+      "AI"
     ]
   },
   "hiring_outlook": "Competitive",
-  "hiring_outlook_reason": "High active demand (50 postings across multiple employers) means pay transparency and ad clarity matter.",
+  "hiring_outlook_reason": "High active demand (49 postings across multiple employers) means pay transparency and ad clarity matter.",
   "run_notes": {
     "questions_and_answers": [
       {
         "questions": [
-          "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)?",
-          "Which specific city or region in Texas are you targeting for this role?"
+          "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer)?",
+          "Which city or specific region in Texas should the job be located in?"
         ],
-        "answer": "Software Engineer in Austin, Texas"
+        "answer": "data analyst"
+      },
+      {
+        "questions": [
+          "Which specific city or metro area should we target (e.g., Austin, TX) rather than 'Texas'?"
+        ],
+        "answer": "Bangalore"
       }
     ],
     "postings_fetched": 50,
-    "postings_relevant": 50,
-    "postings_analyzed": 50,
+    "postings_relevant": 49,
+    "postings_analyzed": 49,
     "failed_batches": 0,
     "broadening_attempts": 0,
     "assumptions": [
       "Confidence thresholds: High >= 15 postings, Medium = 5-14 postings, Low < 5 postings.",
-      "Excluded 44 Adzuna-predicted salaries from employer-disclosed pay statistics."
+      "Cross-currency salaries were normalized to USD using static reference FX rates."
     ],
     "limitations": [
       "Job postings measure employer demand and provide limited evidence about candidate supply."

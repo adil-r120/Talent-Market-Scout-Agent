@@ -5,7 +5,7 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from talent_scout.adzuna import (
+from talent_scout.adzuna_client import (
     AdzunaAPIError,
     AdzunaAuthError,
     AdzunaClient,

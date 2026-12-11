@@ -2,7 +2,7 @@
 
 ## 1. Architecture and State Design
 
-The agent is a LangGraph `StateGraph` (`src/talent_scout/graph.py`) backed by `MemorySaver` and a typed `ScoutState` dictionary.
+The agent is a LangGraph `StateGraph` (`src/talent_scout/scout_workflow.py`) backed by `MemorySaver` and a typed `ScoutState` dictionary.
 
 My main design rule was to split LLM work from math:
 - **What Gemini does:** Parses the user's request, checks if the role or location is too broad, picks arguments for the `search_adzuna_jobs` tool, extracts skills and pay-period hints from posting batches (`<= 200` postings and `<= 24,000` chars per batch), and writes the 2-3 sentence summary.

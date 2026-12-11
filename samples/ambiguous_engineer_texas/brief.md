@@ -1,51 +1,53 @@
-# Talent Market Brief: Software Engineer — Austin
+# Talent Market Brief: Data Analyst — Bangalore
 
 ## Summary
-The Software Engineer talent market in Austin features 50 total postings, indicating a competitive landscape with high active demand across multiple employers. Currently, salary disclosure stands at 12.0 percent across 6 postings with a median salary of 169000.0 USD. Key technical skills in demand include Distributed Systems, AI, Java, Cloud-native, and Python.
+The talent market for Data Analysts in Bangalore features a competitive outlook with 49 total postings across multiple employers. Salary disclosure stands at 12.2% across 6 postings, with a median salary of 15300.0 USD. Top demanded skills include Data Analysis, Analytics, Data Analytics, Data Science, and AI.
 
 ## Hiring Outlook
-**Competitive** — High active demand (50 postings across multiple employers) means pay transparency and ad clarity matter.
+**Competitive** — High active demand (49 postings across multiple employers) means pay transparency and ad clarity matter.
 
 ## Key Insights
-- **[High] Demand & volume** (50 postings): Found 50 unique relevant postings (29 in last 7 days, 50 in last 30 days); top hiring employers: Elastic (12), Oracle Corporation (4), Charles Schwab (3). | Evidence IDs: 5996272974, 5996272946, 5975947797, 5994772344, 5996233668
-- **[Medium] Compensation** (6 postings): 12.0% (6/50) disclosed employer pay; annualized median is USD 169,000 (middle 50%: USD 138,750 - 197,000). | Evidence IDs: 5996272974, 5996272946, 5975947797, 5994422570, 5989004465
-- **[Medium] Skills** (13 postings): Most-requested skills across analyzed postings: Distributed Systems (13), AI (8), Java (5), Cloud-native (4), Python (4). | Evidence IDs: 5973283151, 5989968957, 5989973342, 5993502129, 5993502239
+- **[High] Demand & volume** (49 postings): Found 49 unique relevant postings (17 in last 7 days, 49 in last 30 days); top hiring employers: Eurofins GSC IT DC (3), Smiths Detection (2), Euromonitor (2). | Evidence IDs: 5983734064, 5969568911, 5989783492, 5987239980, 5972370915
+- **[Medium] Compensation** (6 postings): 12.2% (6/49) disclosed employer pay; annualized median is USD 15,300 (middle 50%: USD 13,200 - 18,750). | Evidence IDs: 5987233012, 5997996462, 5964494066, 5963084588, 5967974292
+- **[High] Skills** (16 postings): Most-requested skills across analyzed postings: Data Analysis (16), Analytics (6), Data Analytics (6), Data Science (5), AI (4). | Evidence IDs: 5964494066, 5964782207, 5967974292, 5969568911, 5970531286
 
 ## Recommendations
-- **Suggested Job Title:** Software Engineer
-- **Recommended Salary Band:** USD 138,750 - 197,000 per year (middle 50%)
-- **Top Skills to Lead With:** Distributed Systems, AI, Java, Cloud-native, Python
+- **Suggested Job Title:** Data Analyst
+- **Recommended Salary Band:** USD 13,200 - 18,750 per year (middle 50%)
+- **Top Skills to Lead With:** Data Analysis, Analytics, Data Analytics, Data Science, AI
 
 ## Compensation Breakdown
-- **Employer-Disclosed Salary Rate:** 12.0% (6 postings, excluding 44 predicted and 0 incompatible)
-- **Annualized Median (USD):** USD 169,000 (Middle 50%: USD 138,750 – USD 197,000)
+- **Employer-Disclosed Salary Rate:** 12.2% (6 postings, excluding 0 predicted and 0 incompatible)
+- **Annualized Median (USD):** USD 15,300 (Middle 50%: USD 13,200 – USD 18,750)
 
 ## Top Hiring Employers
-- Elastic: 12 postings
-- Oracle Corporation: 4 postings
-- Charles Schwab: 3 postings
-- Procore: 3 postings
-- IBM: 2 postings
+- Eurofins GSC IT DC: 3 postings
+- Smiths Detection: 2 postings
+- Euromonitor: 2 postings
+- HyrHub: 2 postings
+- Labcorp: 2 postings
 
 ## Top Requested Skills
-- **Distributed Systems**: 13 postings (26.0%)
-- **AI**: 8 postings (16.0%)
-- **Java**: 5 postings (10.0%)
-- **Cloud-native**: 4 postings (8.0%)
-- **Python**: 4 postings (8.0%)
-- **Search AI**: 4 postings (8.0%)
-- **C++**: 3 postings (6.0%)
-- **Cloud Infrastructure**: 3 postings (6.0%)
-- **Database Internals**: 3 postings (6.0%)
-- **Elasticsearch**: 3 postings (6.0%)
+- **Data Analysis**: 16 postings (32.7%)
+- **Analytics**: 6 postings (12.2%)
+- **Data Analytics**: 6 postings (12.2%)
+- **Data Science**: 5 postings (10.2%)
+- **AI**: 4 postings (8.2%)
+- **Business Intelligence**: 4 postings (8.2%)
+- **Payments**: 4 postings (8.2%)
+- **SQL**: 4 postings (8.2%)
+- **Data Governance**: 3 postings (6.1%)
+- **Data Modeling**: 3 postings (6.1%)
 
 ## Run Notes & Methodology
-- **Postings:** 50 fetched, 50 relevant, 50 analyzed (0 failed batches), 0 broadening attempts.
+- **Postings:** 50 fetched, 49 relevant, 49 analyzed (0 failed batches), 0 broadening attempts.
 - **Clarifications:**
-  - Q: What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)? / Which specific city or region in Texas are you targeting for this role?
-    A: Software Engineer in Austin, Texas
+  - Q: What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer)? / Which city or specific region in Texas should the job be located in?
+    A: data analyst
+  - Q: Which specific city or metro area should we target (e.g., Austin, TX) rather than 'Texas'?
+    A: Bangalore
 - **Assumptions:**
   - Confidence thresholds: High >= 15 postings, Medium = 5-14 postings, Low < 5 postings.
-  - Excluded 44 Adzuna-predicted salaries from employer-disclosed pay statistics.
+  - Cross-currency salaries were normalized to USD using static reference FX rates.
 - **Limitations:**
   - Job postings measure employer demand and provide limited evidence about candidate supply.

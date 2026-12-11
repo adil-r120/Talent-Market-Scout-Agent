@@ -1,9 +1,15 @@
 [
   {
     "questions": [
-      "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)?",
-      "Which specific city or region in Texas are you targeting for this role?"
+      "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer)?",
+      "Which city or specific region in Texas should the job be located in?"
     ],
-    "answer": "Software Engineer in Austin, Texas"
+    "answer": "data analyst"
+  },
+  {
+    "questions": [
+      "Which specific city or metro area should we target (e.g., Austin, TX) rather than 'Texas'?"
+    ],
+    "answer": "Bangalore"
   }
 ]
