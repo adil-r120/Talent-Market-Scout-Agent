@@ -1,8 +1,8 @@
 # Talent Market Scout Agent
 
-A human-in-the-loop AI agent built with **LangGraph**, **LangChain**, **Pydantic**, **Google Gemini**, and the **Adzuna Jobs API**. Given a hiring request, it clarifies ambiguous scope via `interrupt()` / `Command(resume=...)`, searches real job postings via model tool-calling, extracts skills in bounded batches, computes deterministic market metrics in Python, and produces a traceable market brief in JSON and Markdown.
+A CLI agent built with Python, LangGraph, LangChain, Pydantic, Google Gemini, and the Adzuna Jobs API. It takes a hiring request, asks clarifying questions when the role or location is too broad, searches real job postings via model tool-calling, and outputs a structured market brief in JSON and Markdown.
 
-## Architecture Overview
+## Graph Flow
 
 ```mermaid
 flowchart TD
@@ -23,56 +23,55 @@ flowchart TD
 
 ## Setup
 
-1. **Create and activate a virtual environment (Windows PowerShell):**
+1. Create and activate a virtual environment (Windows PowerShell):
    ```powershell
    python -m venv .venv
    .\.venv\Scripts\Activate.ps1
    ```
-2. **Install dependencies:**
+2. Install the package and test dependencies:
    ```powershell
    pip install -e ".[dev]"
    ```
-3. **Configure environment variables:**
-   Copy `.env.example` to `.env` and fill in your keys:
+3. Create `.env` from `.env.example` and add your keys:
    ```powershell
    Copy-Item .env.example .env
    ```
-   Required variables in `.env`:
+   Required in `.env`:
    - `ADZUNA_APP_ID`
    - `ADZUNA_APP_KEY`
    - `GOOGLE_API_KEY`
    - `GEMINI_MODEL` (defaults to `gemini-3.5-flash-lite`)
 
-## Copy-Paste CLI Commands
+## Running the CLI
 
-Run a clear request:
+Clear request (skips clarification):
 ```powershell
 .\.venv\Scripts\python.exe -m talent_scout.cli "Data Analyst, London, UK" --save-dir samples/clear_data_analyst_london
 ```
 
-Run an ambiguous request (triggers interactive clarification pause & resume):
+Ambiguous request (pauses for clarification, then resumes on the same thread):
 ```powershell
 .\.venv\Scripts\python.exe -m talent_scout.cli "Engineer, Texas" --save-dir samples/ambiguous_engineer_texas
 ```
-When prompted, enter:
+When prompted, enter a specific role and city, for example:
 ```text
-Backend Software Engineer, Austin, Texas
+Software Engineer in Austin, Texas
 ```
 
-Run the automated test suite (runs offline with mocked HTTP and LLM stubs):
+Run the offline test suite:
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
 
 ## Confidence Thresholds
 
-- **High:** `>= 15` supporting postings (for compensation: `>= 10` employer-disclosed postings and `>= 40%` disclosure rate).
-- **Medium:** `5–14` supporting postings (for compensation: `5–9` employer-disclosed postings).
-- **Low:** `< 5` supporting postings (directional only).
+- **High:** 15 or more supporting postings (for compensation: 10+ employer-disclosed postings and at least 40% disclosure rate).
+- **Medium:** 5 to 14 supporting postings (for compensation: 5 to 9 employer-disclosed postings).
+- **Low:** Fewer than 5 supporting postings (directional only).
 
 ## Known Limitations
 
-- **Demand-side signal only:** Job postings measure employer demand and provide limited evidence about candidate supply.
-- **Salary normalization:** Hourly rates are annualized at `2,080` hours/year and daily rates at `260` days/year; Adzuna-predicted salaries (`salary_is_predicted=1`) are excluded from employer-disclosed statistics.
-- **Snippet truncation:** Adzuna search results return truncated job descriptions, which can undercount secondary skills.
-- **Static FX rates:** Cross-currency normalization uses static reference rates documented in `RunNotes.assumptions`.
+- Job postings reflect employer demand only and give limited evidence about candidate supply.
+- Adzuna search results return truncated job descriptions, which can miss skills mentioned later in the full ad.
+- Adzuna-predicted salaries (`salary_is_predicted=1`) are excluded from employer-disclosed pay stats; hourly/daily rates are annualized at 2,080 hours/year and 260 days/year.
+- Cross-currency conversion uses static reference FX rates listed in `RunNotes.assumptions`.
