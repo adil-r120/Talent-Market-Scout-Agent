@@ -6,7 +6,7 @@ from typing import Any
 
 from langchain_core.tools import BaseTool, tool
 
-from talent_scout.adzuna_client import AdzunaClient, AdzunaError
+from talent_market_scout.adzuna_client import AdzunaClient, AdzunaError
 
 
 def build_adzuna_search_tool(client: AdzunaClient) -> BaseTool:

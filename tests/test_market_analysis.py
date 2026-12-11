@@ -4,14 +4,14 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
 
-from talent_scout.market_analysis import (
+from talent_market_scout.market_analysis import (
     canonicalize_skill,
     chunk_postings_for_llm,
     compute_market_metrics,
     deduplicate_postings,
     is_posting_relevant,
 )
-from talent_scout.models import ExtractedPostingEvidence, JobPosting
+from talent_market_scout.models import ExtractedPostingEvidence, JobPosting
 
 
 def _posting(

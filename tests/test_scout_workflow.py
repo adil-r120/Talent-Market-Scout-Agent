@@ -10,10 +10,10 @@ import httpx
 from langchain_core.messages import AIMessage
 from langgraph.types import Command
 
-from talent_scout.adzuna_client import AdzunaClient
-from talent_scout.config import Settings
-from talent_scout.models import BatchExtractionResult, ExtractedPostingEvidence
-from talent_scout.scout_workflow import BriefSummaryOutput, IntakeAssessment, build_scout_graph
+from talent_market_scout.adzuna_client import AdzunaClient
+from talent_market_scout.config import Settings
+from talent_market_scout.models import BatchExtractionResult, ExtractedPostingEvidence
+from talent_market_scout.scout_workflow import BriefSummaryOutput, IntakeAssessment, build_scout_graph
 
 
 class FakeStructuredLLM:

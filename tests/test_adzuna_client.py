@@ -5,7 +5,7 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from talent_scout.adzuna_client import (
+from talent_market_scout.adzuna_client import (
     AdzunaAPIError,
     AdzunaAuthError,
     AdzunaClient,
@@ -14,7 +14,7 @@ from talent_scout.adzuna_client import (
     AdzunaNetworkError,
     AdzunaRateLimitError,
 )
-from talent_scout.config import Settings
+from talent_market_scout.config import Settings
 
 
 def _make_client(handler, settings: Settings) -> AdzunaClient:

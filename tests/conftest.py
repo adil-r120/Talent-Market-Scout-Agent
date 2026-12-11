@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from talent_scout.config import Settings
+from talent_market_scout.config import Settings
 
 
 @pytest.fixture

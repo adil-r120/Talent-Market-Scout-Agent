@@ -25,7 +25,7 @@ dev = [
 ]
 
 [project.scripts]
-talent-scout = "talent_scout.cli:main"
+talent-scout = "talent_market_scout.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

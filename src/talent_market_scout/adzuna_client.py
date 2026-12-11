@@ -8,8 +8,8 @@ from typing import Any
 
 import httpx
 
-from talent_scout.config import Settings
-from talent_scout.models import AdzunaSearchResponse, JobPosting
+from talent_market_scout.config import Settings
+from talent_market_scout.models import AdzunaSearchResponse, JobPosting
 
 COUNTRY_CURRENCY_MAP: dict[str, str] = {
     "gb": "GBP",

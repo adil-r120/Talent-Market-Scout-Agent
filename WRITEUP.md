@@ -2,7 +2,7 @@
 
 ## 1. Architecture and State Design
 
-The agent is a LangGraph `StateGraph` (`src/talent_scout/scout_workflow.py`) backed by `MemorySaver` and a typed `ScoutState` dictionary.
+The agent is a LangGraph `StateGraph` (`src/talent_market_scout/scout_workflow.py`) backed by `MemorySaver` and a typed `ScoutState` dictionary.
 
 My main design rule was to split LLM work from math:
 - **What Gemini does:** Parses the user's request, checks if the role or location is too broad, picks arguments for the `search_adzuna_jobs` tool, extracts skills and pay-period hints from posting batches (`<= 200` postings and `<= 24,000` chars per batch), and writes the 2-3 sentence summary.
@@ -14,7 +14,7 @@ My main design rule was to split LLM work from math:
 
 If `intake` sees a generic role (like `"Engineer"`) or a broad location (like `"Texas"`), `route_after_intake` sends the run to `clarify`. That node calls LangGraph's `interrupt()` with 1 to 3 questions and saves the state under the session `thread_id`.
 
-In `src/talent_scout/cli.py`, the CLI sees `"__interrupt__"` in the result, prints the questions, waits for the user's input, and calls `app.invoke(Command(resume=answer), config=config)` on the same `thread_id`. If the answer is still missing a role or city, the graph asks again for the missing piece up to `MAX_CLARIFICATION_ATTEMPTS = 2`, then exits cleanly via `abort_run` instead of guessing or looping forever.
+In `src/talent_market_scout/cli.py`, the CLI sees `"__interrupt__"` in the result, prints the questions, waits for the user's input, and calls `app.invoke(Command(resume=answer), config=config)` on the same `thread_id`. If the answer is still missing a role or city, the graph asks again for the missing piece up to `MAX_CLARIFICATION_ATTEMPTS = 2`, then exits cleanly via `abort_run` instead of guessing or looping forever.
 
 ## 3. Failure Modes
 

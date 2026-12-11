@@ -13,16 +13,16 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
 from pydantic import BaseModel, Field
 
-from talent_scout.adzuna_client import AdzunaClient
-from talent_scout.brief_renderer import render_brief_markdown
-from talent_scout.config import Settings
-from talent_scout.market_analysis import (
+from talent_market_scout.adzuna_client import AdzunaClient
+from talent_market_scout.brief_renderer import render_brief_markdown
+from talent_market_scout.config import Settings
+from talent_market_scout.market_analysis import (
     chunk_postings_for_llm,
     compute_market_metrics,
     deduplicate_postings,
     is_posting_relevant,
 )
-from talent_scout.models import (
+from talent_market_scout.models import (
     BatchExtractionResult,
     ClarificationTurn,
     ExtractedPostingEvidence,
@@ -33,7 +33,7 @@ from talent_scout.models import (
     RunNotes,
     SearchPlan,
 )
-from talent_scout.search_tools import build_adzuna_search_tool
+from talent_market_scout.search_tools import build_adzuna_search_tool
 
 logger = logging.getLogger(__name__)
 
@@ -41,17 +41,17 @@ MAX_CLARIFICATION_ATTEMPTS = 2
 MAX_BROADENING_ATTEMPTS = 2
 
 ALLOWED_CHECKPOINT_MODELS: tuple[tuple[str, str], ...] = (
-    ("talent_scout.models", "HiringRequest"),
-    ("talent_scout.models", "ClarificationTurn"),
-    ("talent_scout.models", "SearchPlan"),
-    ("talent_scout.models", "JobPosting"),
-    ("talent_scout.models", "ExtractedPostingEvidence"),
-    ("talent_scout.models", "MarketBrief"),
-    ("talent_scout.models", "MarketInsight"),
-    ("talent_scout.models", "SkillCount"),
-    ("talent_scout.models", "CompensationSummary"),
-    ("talent_scout.models", "Recommendations"),
-    ("talent_scout.models", "RunNotes"),
+    ("talent_market_scout.models", "HiringRequest"),
+    ("talent_market_scout.models", "ClarificationTurn"),
+    ("talent_market_scout.models", "SearchPlan"),
+    ("talent_market_scout.models", "JobPosting"),
+    ("talent_market_scout.models", "ExtractedPostingEvidence"),
+    ("talent_market_scout.models", "MarketBrief"),
+    ("talent_market_scout.models", "MarketInsight"),
+    ("talent_market_scout.models", "SkillCount"),
+    ("talent_market_scout.models", "CompensationSummary"),
+    ("talent_market_scout.models", "Recommendations"),
+    ("talent_market_scout.models", "RunNotes"),
 )
 
 

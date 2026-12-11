@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from talent_scout.cli import run_cli_session
-from talent_scout.config import Settings
+from talent_market_scout.cli import run_cli_session
+from talent_market_scout.config import Settings
 from tests.test_scout_workflow import FakeChatModel, _make_mock_adzuna
 
 

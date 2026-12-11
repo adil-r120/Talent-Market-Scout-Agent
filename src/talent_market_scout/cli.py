@@ -11,10 +11,10 @@ from typing import Any
 
 from langgraph.types import Command
 
-from talent_scout.adzuna_client import AdzunaClient
-from talent_scout.config import Settings, load_settings
-from talent_scout.gemini_client import create_gemini_llm
-from talent_scout.scout_workflow import ScoutState, build_scout_graph
+from talent_market_scout.adzuna_client import AdzunaClient
+from talent_market_scout.config import Settings, load_settings
+from talent_market_scout.gemini_client import create_gemini_llm
+from talent_market_scout.scout_workflow import ScoutState, build_scout_graph
 
 
 def run_cli_session(

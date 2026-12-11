@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-from talent_scout.config import Settings
+from talent_market_scout.config import Settings
 
 
 class LLMConfigError(Exception):

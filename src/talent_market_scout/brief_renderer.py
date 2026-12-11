@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from talent_scout.models import MarketBrief
+from talent_market_scout.models import MarketBrief
 
 
 def render_brief_markdown(brief: MarketBrief) -> str:

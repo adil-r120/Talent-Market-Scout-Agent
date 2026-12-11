@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from typing import Any, Literal
 
-from talent_scout.models import (
+from talent_market_scout.models import (
     CompensationSummary,
     ExtractedPostingEvidence,
     JobPosting,
