@@ -28,8 +28,8 @@ dev = [
 talent-scout = "talent_market_scout.cli:main"
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["source"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["source"]
