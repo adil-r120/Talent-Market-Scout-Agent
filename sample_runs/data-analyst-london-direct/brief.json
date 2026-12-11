@@ -1,11 +1,11 @@
 {
   "role": "Data Analyst",
   "location": "London",
-  "summary": "The London Data Analyst market features 46 total postings reflecting competitive demand across multiple employers. Employers provide a salary disclosure rate of 56.5% across 26 postings, yielding a median salary of 66250.0 GBP. Key required skills for these roles include Data Analysis, Dashboarding, Reporting, Microsoft Excel, and Analytics.",
+  "summary": "The talent market for Data Analysts in London features 46 total postings, reflecting a competitive landscape with high active demand across multiple employers. A salary disclosure rate of 56.5% across 26 postings reveals a median salary of 66250.0 GBP. Key in-demand skills for these roles include Data Analysis, Analytics, Dashboarding, Microsoft Excel, and Reporting.",
   "insights": [
     {
       "dimension": "Demand & volume",
-      "finding": "Found 46 unique relevant postings (13 in last 7 days, 43 in last 30 days); top hiring employers: Data Idols (4), SR2 REC LTD (2), Arcas Technology Ltd (2).",
+      "finding": "Found 46 unique relevant postings (13 in last 7 days, 42 in last 30 days); top hiring employers: Data Idols (4), SR2 REC LTD (2), Arcas Technology Ltd (2).",
       "confidence": "High",
       "supporting_postings": 46,
       "evidence_ids": [
@@ -15,10 +15,10 @@
         "5994408403",
         "5993717370",
         "5999891191",
-        "5983278437",
         "5969430435",
         "5968619543",
-        "5997892610"
+        "5997892610",
+        "5970392973"
       ]
     },
     {
@@ -41,9 +41,9 @@
     },
     {
       "dimension": "Skills",
-      "finding": "Most-requested skills across analyzed postings: Data Analysis (33), Dashboarding (5), Reporting (5), Microsoft Excel (4), Analytics (3).",
+      "finding": "Most-requested skills across analyzed postings: Data Analysis (39), Analytics (6), Dashboarding (4), Microsoft Excel (4), Reporting (4).",
       "confidence": "High",
-      "supporting_postings": 33,
+      "supporting_postings": 39,
       "evidence_ids": [
         "5961481547",
         "5961686770",
@@ -51,10 +51,10 @@
         "5962018086",
         "5962888230",
         "5962892955",
-        "5968768358",
-        "5969341798",
-        "5969430435",
-        "5970392973"
+        "5964588754",
+        "5968349937",
+        "5968619543",
+        "5968768358"
       ]
     }
   ],
@@ -83,8 +83,8 @@
   "top_skills": [
     {
       "skill": "Data Analysis",
-      "posting_count": 33,
-      "share_pct": 71.7,
+      "posting_count": 39,
+      "share_pct": 84.8,
       "evidence_ids": [
         "5961481547",
         "5961686770",
@@ -92,34 +92,34 @@
         "5962018086",
         "5962888230",
         "5962892955",
-        "5968768358",
-        "5969341798",
-        "5969430435",
-        "5970392973"
+        "5964588754",
+        "5968349937",
+        "5968619543",
+        "5968768358"
+      ]
+    },
+    {
+      "skill": "Analytics",
+      "posting_count": 6,
+      "share_pct": 13.0,
+      "evidence_ids": [
+        "5978560275",
+        "5981031247",
+        "5981486190",
+        "5986331388",
+        "5989753835",
+        "5990297004"
       ]
     },
     {
       "skill": "Dashboarding",
-      "posting_count": 5,
-      "share_pct": 10.9,
+      "posting_count": 4,
+      "share_pct": 8.7,
       "evidence_ids": [
         "5968349937",
-        "5968619543",
         "5978559069",
         "5978560275",
         "5978563648"
-      ]
-    },
-    {
-      "skill": "Reporting",
-      "posting_count": 5,
-      "share_pct": 10.9,
-      "evidence_ids": [
-        "5968619543",
-        "5970392973",
-        "5973212314",
-        "5983278437",
-        "5993717370"
       ]
     },
     {
@@ -134,23 +134,14 @@
       ]
     },
     {
-      "skill": "Analytics",
-      "posting_count": 3,
-      "share_pct": 6.5,
+      "skill": "Reporting",
+      "posting_count": 4,
+      "share_pct": 8.7,
       "evidence_ids": [
-        "5964588754",
-        "5981486190",
-        "5999891191"
-      ]
-    },
-    {
-      "skill": "Business Analysis",
-      "posting_count": 3,
-      "share_pct": 6.5,
-      "evidence_ids": [
-        "5964588754",
+        "5968619543",
         "5970392973",
-        "5998041864"
+        "5978563651",
+        "5983278437"
       ]
     },
     {
@@ -173,21 +164,21 @@
       ]
     },
     {
+      "skill": "Business Analysis",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "evidence_ids": [
+        "5964588754",
+        "5970392973"
+      ]
+    },
+    {
       "skill": "Business Intelligence",
       "posting_count": 2,
       "share_pct": 4.3,
       "evidence_ids": [
         "5978560275",
         "5978563648"
-      ]
-    },
-    {
-      "skill": "Business Reporting",
-      "posting_count": 2,
-      "share_pct": 4.3,
-      "evidence_ids": [
-        "5961786001",
-        "5978563651"
       ]
     },
     {
@@ -200,11 +191,11 @@
       ]
     },
     {
-      "skill": "Dashboard Design",
+      "skill": "Dashboards",
       "posting_count": 2,
       "share_pct": 4.3,
       "evidence_ids": [
-        "5983278437",
+        "5968619543",
         "5993717370"
       ]
     },
@@ -213,8 +204,8 @@
       "posting_count": 2,
       "share_pct": 4.3,
       "evidence_ids": [
-        "5978560275",
-        "5978563648"
+        "5978563648",
+        "5999754587"
       ]
     },
     {
@@ -224,6 +215,24 @@
       "evidence_ids": [
         "5970687719",
         "5983667295"
+      ]
+    },
+    {
+      "skill": "Data Reconciliation",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "evidence_ids": [
+        "5970687719",
+        "5983667295"
+      ]
+    },
+    {
+      "skill": "Healthcare Data",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "evidence_ids": [
+        "5974914283",
+        "5974915000"
       ]
     },
     {
@@ -245,21 +254,21 @@
       ]
     },
     {
-      "skill": "Power Query",
+      "skill": "Modelling",
       "posting_count": 2,
       "share_pct": 4.3,
       "evidence_ids": [
-        "5997892610",
-        "5999754587"
+        "5962888230",
+        "5986331388"
       ]
     },
     {
-      "skill": "Reconciliation",
+      "skill": "Modern Data Stack",
       "posting_count": 2,
       "share_pct": 4.3,
       "evidence_ids": [
-        "5970687719",
-        "5983667295"
+        "5981031247",
+        "5981486190"
       ]
     },
     {
@@ -280,27 +289,19 @@
       ]
     },
     {
-      "skill": "AML",
+      "skill": "Analytics Engineering",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5999891191"
+      ]
+    },
+    {
+      "skill": "Anti-Money Laundering",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
         "5973943507"
-      ]
-    },
-    {
-      "skill": "Ad Impressions",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5993717370"
-      ]
-    },
-    {
-      "skill": "Analytical Modelling",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5986331388"
       ]
     },
     {
@@ -320,7 +321,15 @@
       ]
     },
     {
-      "skill": "Change Management",
+      "skill": "Business Reporting",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5961786001"
+      ]
+    },
+    {
+      "skill": "Change & Engagement",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
@@ -333,6 +342,14 @@
       "share_pct": 2.2,
       "evidence_ids": [
         "5962018086"
+      ]
+    },
+    {
+      "skill": "Compliance",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5973943507"
       ]
     },
     {
@@ -360,11 +377,27 @@
       ]
     },
     {
-      "skill": "Data Analytics Platform",
+      "skill": "Dashboard Design",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
-        "5968619543"
+        "5983278437"
+      ]
+    },
+    {
+      "skill": "Data Accuracy",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5978563648"
+      ]
+    },
+    {
+      "skill": "Data Integrity",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5983278437"
       ]
     },
     {
@@ -373,22 +406,6 @@
       "share_pct": 2.2,
       "evidence_ids": [
         "5970451089"
-      ]
-    },
-    {
-      "skill": "Data Logic Design",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5968349937"
-      ]
-    },
-    {
-      "skill": "Data Manipulation",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5999754587"
       ]
     },
     {
@@ -480,7 +497,7 @@
       ]
     },
     {
-      "skill": "Finance Data Analysis",
+      "skill": "Financial Analysis",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
@@ -488,7 +505,7 @@
       ]
     },
     {
-      "skill": "Financial Crime Compliance",
+      "skill": "Financial Crime",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
@@ -504,19 +521,11 @@
       ]
     },
     {
-      "skill": "Health Analytics",
+      "skill": "Health Tech",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
         "5962892955"
-      ]
-    },
-    {
-      "skill": "Healthcare Data",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5974914283"
       ]
     },
     {
@@ -533,6 +542,14 @@
       "share_pct": 2.2,
       "evidence_ids": [
         "5978559069"
+      ]
+    },
+    {
+      "skill": "KPIs",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5978560275"
       ]
     },
     {
@@ -568,27 +585,11 @@
       ]
     },
     {
-      "skill": "Modelling",
+      "skill": "Microsoft Power Query",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
-        "5962888230"
-      ]
-    },
-    {
-      "skill": "Modern Data Stack",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5981031247"
-      ]
-    },
-    {
-      "skill": "Operational Analysis",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5968349937"
+        "5999754587"
       ]
     },
     {
@@ -608,11 +609,19 @@
       ]
     },
     {
-      "skill": "Portfolio Data Analysis",
+      "skill": "Portfolio Data",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
         "5996339439"
+      ]
+    },
+    {
+      "skill": "Power Query",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5997892610"
       ]
     },
     {
@@ -640,15 +649,23 @@
       ]
     },
     {
-      "skill": "Risk Management",
+      "skill": "Risk Analysis",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
-        "5973943507"
+        "5968349937"
       ]
     },
     {
       "skill": "SAP Business Objects",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5978563651"
+      ]
+    },
+    {
+      "skill": "Security and Governance",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
@@ -661,14 +678,6 @@
       "share_pct": 2.2,
       "evidence_ids": [
         "5978563651"
-      ]
-    },
-    {
-      "skill": "Spreadsheets",
-      "posting_count": 1,
-      "share_pct": 2.2,
-      "evidence_ids": [
-        "5997891835"
       ]
     },
     {
@@ -688,11 +697,27 @@
       ]
     },
     {
-      "skill": "Strategic Planning",
+      "skill": "Statistics",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5997891835"
+      ]
+    },
+    {
+      "skill": "Strategic Analysis",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
         "5978559069"
+      ]
+    },
+    {
+      "skill": "Systems Analysis",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5970680896"
       ]
     },
     {
@@ -704,6 +729,14 @@
       ]
     },
     {
+      "skill": "Testing",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "evidence_ids": [
+        "5978559069"
+      ]
+    },
+    {
       "skill": "ThoughtSpot",
       "posting_count": 1,
       "share_pct": 2.2,
@@ -712,7 +745,7 @@
       ]
     },
     {
-      "skill": "Treasury Analytics",
+      "skill": "Treasury",
       "posting_count": 1,
       "share_pct": 2.2,
       "evidence_ids": [
@@ -761,10 +794,10 @@
     "salary_band": "GBP 47,954 - 95,000 per year (middle 50%)",
     "top_skills_to_lead_with": [
       "Data Analysis",
+      "Analytics",
       "Dashboarding",
-      "Reporting",
       "Microsoft Excel",
-      "Analytics"
+      "Reporting"
     ]
   },
   "hiring_outlook": "Competitive",
