@@ -46,12 +46,12 @@ flowchart TD
 
 Clear request (skips clarification):
 ```powershell
-.\.venv\Scripts\python.exe -m talent_scout.cli "Data Analyst, London, UK" --save-dir samples/clear_data_analyst_london
+.\.venv\Scripts\python.exe -m talent_scout.cli "Data Analyst, London, UK" --save-dir samples/data-analyst-london-direct
 ```
 
 Ambiguous request (pauses for clarification, then resumes on the same thread):
 ```powershell
-.\.venv\Scripts\python.exe -m talent_scout.cli "Engineer, Texas" --save-dir samples/ambiguous_engineer_texas
+.\.venv\Scripts\python.exe -m talent_scout.cli "Engineer, Texas" --save-dir samples/engineer-texas-with-clarification
 ```
 When prompted, enter a specific role and city, for example:
 ```text
