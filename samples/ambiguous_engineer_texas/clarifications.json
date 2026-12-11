@@ -1,0 +1,9 @@
+[
+  {
+    "questions": [
+      "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)?",
+      "Which specific city or region in Texas are you targeting for this role?"
+    ],
+    "answer": "Software Engineer in Austin, Texas"
+  }
+]
