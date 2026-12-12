@@ -1,5 +1,7 @@
 # Talent Market Scout Agent - Write-up
 
+**Live Demo Video:** [Watch the end-to-end walkthrough](https://drive.google.com/file/d/1czwmL-B1b_j6lht8g1EfPhMmLDAZJMW6/view?usp=drive_link)
+
 ## 1. Architecture and State Design
 
 The agent is a LangGraph `StateGraph` (`source/talent_market_scout/scout_workflow.py`) backed by `MemorySaver` and a typed `ScoutState` dictionary.
